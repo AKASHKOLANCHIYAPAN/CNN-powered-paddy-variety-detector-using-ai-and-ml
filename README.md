@@ -1,0 +1,2 @@
+# CNN-powered-paddy-variety-detector-using-ai-and-ml
+This project uses a Convolutional Neural Network (CNN) to automatically identify and classify different paddy (rice) varieties based on image data. The model is trained on a dataset of paddy images to help farmers, researchers, and agronomists accurately recognize cropvarieties. The system aims to enhance automation in crop identification using AI 
